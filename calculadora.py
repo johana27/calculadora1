@@ -9,7 +9,7 @@ class Calculator(QWidget):
     def __init__(self):
         super().__init__()
         self.setWindowTitle("Calculadora")
-        self.setStyleSheet("background-color:#ffe8f6;")
+        self.setStyleSheet("background-color:orange;")
         self.setWindowIcon(QIcon("calc.png"))
         self.resize(100, 100)
         self.welcome = QLabel("CASIO")
